@@ -1,0 +1,2 @@
+Beginner’s guide to Web Scraping in Python (using BeautifulSoup)
+https://www.analyticsvidhya.com/blog/2015/10/beginner-guide-web-scraping-beautiful-soup-python/
